@@ -246,7 +246,7 @@ public class MyHashMap<K, V> {
                     transferred++;
                 }
             }
-            logger.log(Level.FINE, "Перехешировано {0} элементов", transferred);
+            logger.log(Level.FINE, "Перехэшировано {0} элементов", transferred);
         }
     }
 
